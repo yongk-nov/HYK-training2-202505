@@ -6,6 +6,31 @@ body {
     align-items: center;
     height: 100vh;
     margin: 0;
+    position: relative;
+}
+
+.top-nav {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.nav-btn {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    background-color: transparent;
+    color: #555;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+.nav-btn:hover {
+    background-color: #555;
+    color: white;
+    border-color: #555;
 }
 
 .container {

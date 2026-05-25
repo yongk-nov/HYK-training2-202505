@@ -1,4 +1,7 @@
 document.getElementById('generate-btn').addEventListener('click', generateLottoNumbers);
+document.getElementById('login-btn').addEventListener('click', () => {
+    alert('로그인 기능은 현재 준비 중입니다!');
+});
 
 function generateLottoNumbers() {
     const balls = document.querySelectorAll('.ball');
