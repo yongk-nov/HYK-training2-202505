@@ -1,1 +1,41 @@
-// Add JS here
+document.getElementById('generate-btn').addEventListener('click', generateLottoNumbers);
+
+function generateLottoNumbers() {
+    const balls = document.querySelectorAll('.ball');
+    const numbers = [];
+
+    // Reset balls
+    balls.forEach(ball => {
+        ball.textContent = '?';
+        ball.className = 'ball';
+    });
+
+    // Generate 6 unique numbers between 1 and 45
+    while (numbers.length < 6) {
+        const rand = Math.floor(Math.random() * 45) + 1;
+        if (!numbers.includes(rand)) {
+            numbers.push(rand);
+        }
+    }
+
+    // Sort numbers
+    numbers.sort((a, b) => a - b);
+
+    // Display numbers with animation
+    numbers.forEach((num, index) => {
+        setTimeout(() => {
+            const ball = balls[index];
+            ball.textContent = num;
+            ball.classList.add('active');
+            ball.classList.add(getRangeClass(num));
+        }, index * 200); // Staggered appearance
+    });
+}
+
+function getRangeClass(num) {
+    if (num <= 10) return 'range-1-10';
+    if (num <= 20) return 'range-11-20';
+    if (num <= 30) return 'range-21-30';
+    if (num <= 40) return 'range-31-40';
+    return 'range-41-45';
+}

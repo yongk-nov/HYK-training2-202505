@@ -1,1 +1,79 @@
-/* Add styles here */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.numbers-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.ball {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    transition: all 0.3s ease;
+    box-shadow: inset -3px -3px 5px rgba(0,0,0,0.1);
+}
+
+.ball.active {
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Ball colors based on number ranges */
+.range-1-10 { background-color: #fbc02d; } /* Yellow */
+.range-11-20 { background-color: #1976d2; } /* Blue */
+.range-21-30 { background-color: #d32f2f; } /* Red */
+.range-31-40 { background-color: #7b1fa2; } /* Purple */
+.range-41-45 { background-color: #388e3c; } /* Green */
+
+button {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button:active {
+    transform: scale(0.98);
+}
